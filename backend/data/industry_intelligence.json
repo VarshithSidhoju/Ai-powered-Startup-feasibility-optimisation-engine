@@ -1,0 +1,98 @@
+{
+    "Electronics": {
+        "sentimentScore": 58,
+        "demandScore": 17,
+        "riskScore": 39,
+        "competitionScore": 22
+    },
+    "Audio": {
+        "sentimentScore": 59,
+        "demandScore": 16,
+        "riskScore": 38,
+        "competitionScore": 20
+    },
+    "Storage": {
+        "sentimentScore": 63,
+        "demandScore": 16,
+        "riskScore": 35,
+        "competitionScore": 21
+    },
+    "Computers": {
+        "sentimentScore": 60,
+        "demandScore": 16,
+        "riskScore": 38,
+        "competitionScore": 20
+    },
+    "Accessories": {
+        "sentimentScore": 60,
+        "demandScore": 15,
+        "riskScore": 38,
+        "competitionScore": 19
+    },
+    "Wearables": {
+        "sentimentScore": 60,
+        "demandScore": 17,
+        "riskScore": 38,
+        "competitionScore": 21
+    },
+    "Cafe": {
+        "sentimentScore": 65,
+        "demandScore": 9,
+        "riskScore": 32,
+        "competitionScore": 11
+    },
+    "Fast Food": {
+        "sentimentScore": 64,
+        "demandScore": 11,
+        "riskScore": 33,
+        "competitionScore": 13
+    },
+    "Seafood": {
+        "sentimentScore": 67,
+        "demandScore": 9,
+        "riskScore": 30,
+        "competitionScore": 12
+    },
+    "Pizzeria": {
+        "sentimentScore": 65,
+        "demandScore": 10,
+        "riskScore": 33,
+        "competitionScore": 13
+    },
+    "Desserts": {
+        "sentimentScore": 62,
+        "demandScore": 9,
+        "riskScore": 36,
+        "competitionScore": 11
+    },
+    "Vegan": {
+        "sentimentScore": 64,
+        "demandScore": 10,
+        "riskScore": 33,
+        "competitionScore": 13
+    },
+    "Restaurant": {
+        "sentimentScore": 64,
+        "demandScore": 10,
+        "riskScore": 33,
+        "competitionScore": 12
+    },
+    "Barbecue": {
+        "sentimentScore": 64,
+        "demandScore": 9,
+        "riskScore": 34,
+        "competitionScore": 11
+    },
+    "Indian": {
+        "sentimentScore": 66,
+        "demandScore": 9,
+        "riskScore": 32,
+        "competitionScore": 11
+    },
+    "Mexican": {
+        "sentimentScore": 66,
+        "demandScore": 9,
+        "riskScore": 32,
+        "competitionScore": 12
+    }
+}
